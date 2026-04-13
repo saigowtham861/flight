@@ -1,0 +1,99 @@
+/* Page background */
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #4facfe, #00f2fe);
+}
+
+/* Main container */
+.container {
+  width: 420px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+/* Title */
+h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Form inputs */
+.form input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  transition: 0.3s;
+}
+
+/* Input focus effect */
+.form input:focus {
+  border-color: #4facfe;
+  box-shadow: 0 0 5px rgba(79, 172, 254, 0.5);
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  background: #4facfe;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+/* Button hover */
+button:hover {
+  background: #00c6ff;
+}
+
+/* No data message */
+p {
+  margin-top: 15px;
+  color: red;
+}
+
+/* Flight cards */
+.card {
+  margin-top: 15px;
+  padding: 12px;
+  border-radius: 10px;
+  background: #f9f9f9;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  text-align: left;
+  transition: 0.3s;
+}
+
+/* Card hover */
+.card:hover {
+  transform: scale(1.02);
+}
+
+/* Card text */
+.card p {
+  margin: 5px 0;
+  color: #333;
+}
+
+/* Book button inside card */
+.card button {
+  width: auto;
+  padding: 6px 12px;
+  margin-top: 8px;
+  background: #28a745;
+}
+
+/* Book button hover */
+.card button:hover {
+  background: #218838;
+}

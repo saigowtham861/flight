@@ -1,0 +1,24 @@
+<div class="container">
+
+  <h2>✈️ Flight Booking Dashboard</h2>
+
+  <div class="form">
+    <input placeholder="From" [(ngModel)]="search.from">
+    <input placeholder="To" [(ngModel)]="search.to">
+    <input type="date" [(ngModel)]="search.date">
+
+    <input type="number" placeholder="Min Price" [(ngModel)]="search.minPrice">
+    <input type="number" placeholder="Max Price" [(ngModel)]="search.maxPrice">
+
+    <button (click)="searchFlights()">Get Flights</button>
+  </div>
+
+  <p *ngIf="filteredFlights.length === 0">No flights found</p>
+
+  <div *ngFor="let f of filteredFlights" class="card">
+    <p>{{f.from}} → {{f.to}}</p>
+    <p>{{f.time}}</p>
+    <p>₹{{f.price}}</p>
+  </div>
+
+</div>
